@@ -1,0 +1,165 @@
+.cta {
+  padding: 70px 0;
+  background: #fff;
+}
+
+.cta-box {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+  border-radius: 35px;
+  padding: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  color: #fff;
+  box-shadow: 0 30px 70px rgba(2, 132, 199, .35);
+}
+
+/* Decorative Circle */
+
+.cta-box::before {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  right: -120px;
+  top: -120px;
+  background: rgba(255,255,255,.12);
+  border-radius: 50%;
+}
+
+.cta-box::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  left: -60px;
+  bottom: -60px;
+  background: rgba(255,255,255,.08);
+  border-radius: 50%;
+}
+
+.cta-content{
+    position:relative;
+    z-index:2;
+}
+
+.cta-content span{
+    display:inline-block;
+    padding:8px 18px;
+    background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:50px;
+    font-size:15px;
+    font-weight:600;
+}
+
+.cta-content h2{
+    margin:25px 0 18px;
+    font-size:54px;
+    line-height:1.15;
+    font-weight:800;
+}
+
+.cta-content p{
+    width:600px;
+    max-width:100%;
+    line-height:1.9;
+    color:rgba(255,255,255,.92);
+    font-size:17px;
+}
+
+.cta-btn{
+    position:relative;
+    z-index:2;
+}
+
+.cta-btn button{
+
+    padding:18px 36px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#fff;
+
+    color:#0284c7;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    transition:.35s;
+
+    box-shadow:0 15px 35px rgba(255,255,255,.25);
+
+}
+
+.cta-btn button:hover{
+
+    transform:translateY(-6px) scale(1.03);
+
+    background:#f8fbff;
+
+}
+
+@media(max-width:992px){
+
+.cta-box{
+
+flex-direction:column;
+
+text-align:center;
+
+padding:55px 35px;
+
+}
+
+.cta-content h2{
+
+font-size:42px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.cta{
+
+padding:80px 0;
+
+}
+
+.cta-content h2{
+
+font-size:34px;
+
+}
+
+.cta-content p{
+
+font-size:15px;
+
+}
+
+.cta-btn button{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+}
