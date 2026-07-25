@@ -2,7 +2,7 @@ import "./Hero.css";
 // import heroDoctor from "../../assets/images/hero-doctor.png";
 import { FaArrowRight} from "react-icons/fa";
 import { HiUsers } from "react-icons/hi2";
-import heroDoctor from "../../assets/images/Dentist.png";
+import heroDoctor from "/images/Dentist.png";
 
 const Hero = () => {
   return (

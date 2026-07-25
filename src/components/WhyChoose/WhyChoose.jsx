@@ -5,7 +5,7 @@ import {
   FaHospital,
   FaSmile,
 } from "react-icons/fa";
-import Image from "../../assets/images/WhyChoose.png";
+import Image from "/images/WhyChoose.png";
 
 const features = [
   {

@@ -1,7 +1,7 @@
 import "./Doctors.css";
 import { FaFacebookF, FaInstagram, FaLinkedinIn } from "react-icons/fa";
-import Doctor1 from "../../assets/Images/Doctor1.png";
-import Doctor2 from "../../assets/Images/Doctor2.png";
+import Doctor1 from "/images/Doctor1.png";
+import Doctor2 from "/images/Doctor2.png";
 
 const doctors = [
   {
