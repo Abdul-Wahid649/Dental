@@ -1,3 +1,7 @@
+
+import { Routes, Route } from "react-router-dom";
+
+// Existing components
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 import Services from "./components/Services/Services";
@@ -8,10 +12,10 @@ import Testimonials from "./components/Testimonials/Testimonials";
 import CTA from "./components/CTA/CTA";
 import Footer from "./components/Footer";
 
-function App() {
+// Home component: Home Page ke tamam sections ko combine karta hai.
+function Home() {
   return (
     <>
-      <Navbar />
       <Hero />
       <Services />
       <WhyChoose />
@@ -19,6 +23,26 @@ function App() {
       <Counter />
       <Testimonials />
       <CTA />
+    </>
+  );
+}
+
+function App() {
+  return (
+    <>
+      {/* Navbar har page par visible rahega */}
+      <Navbar />
+
+      {/* Routes different URLs ke according pages show karta hai */}
+      <Routes>
+        {/* Home Page */}
+        <Route path="/" element={<Home />} />
+
+        {/* About Page - abhi placeholder */}
+        <Route path="/about" element={<h1>About Page</h1>} />
+      </Routes>
+
+      {/* Footer har page par visible rahega */}
       <Footer />
     </>
   );
