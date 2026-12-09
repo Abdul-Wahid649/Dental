@@ -11,6 +11,7 @@ import Counter from "./components/Counter/Counter";
 import Testimonials from "./components/Testimonials/Testimonials";
 import CTA from "./components/CTA/CTA";
 import Footer from "./components/Footer";
+import About from "./Pages/About/About";
 
 // Home component: Home Page ke tamam sections ko combine karta hai.
 function Home() {
@@ -38,8 +39,8 @@ function App() {
         {/* Home Page */}
         <Route path="/" element={<Home />} />
 
-        {/* About Page - abhi placeholder */}
-        <Route path="/about" element={<h1>About Page</h1>} />
+        {/* About Page */}
+        <Route path="/about" element={<About />} />
       </Routes>
 
       {/* Footer har page par visible rahega */}
