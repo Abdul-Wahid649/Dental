@@ -1,6 +1,9 @@
 import { useState } from "react";
 import { FaTooth } from "react-icons/fa";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
+// Link React Router ka component hai.
+// Ye page reload kiye baghair navigation karta hai.
+import { Link } from "react-router-dom";
 import "./Navbar.css";
 
 const Navbar = () => {
@@ -20,11 +23,11 @@ const Navbar = () => {
 
         {/* Desktop Menu */}
         <nav className={`nav-links ${menuOpen ? "active" : ""}`}>
-          <a href="/" onClick={() => setMenuOpen(false)}>Home</a>
-          <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
-          <a href="#services" onClick={() => setMenuOpen(false)}>Services</a>
-          <a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
-
+          <Link to="/">Home</Link>
+          <Link to="/about">About</Link>
+          <Link to="/services">Services</Link>
+          <Link to="/doctors">Doctors</Link>
+          <Link to="/contact">Contact</Link>
           <button className="appointment-btn mobile-btn">
             Book Appointment
           </button>
